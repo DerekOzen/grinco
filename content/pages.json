@@ -1,22 +1,5 @@
 [
   {
-    "id": "pg-1",
-    "path": "/header",
-    "type": "page",
-    "title": "Header",
-    "seoTitle": "Grinco Tree Services Melbourne | Western Suburbs Tree Care",
-    "seoDescription": "Grinco looks after trees across Melbourne's western suburbs for homes, businesses and builders. See the full service range and request a free quote today.",
-    "layout": "mockup",
-    "headerPartId": "header-1",
-    "footerPartId": "footer-1",
-    "status": "deleted",
-    "updatedAt": "2026-12-14T00:53:40.102Z",
-    "updatedBy": "alper",
-    "createdAt": "2026-12-14T00:53:11.394Z",
-    "createdBy": "alper",
-    "isHome": false
-  },
-  {
     "id": "pg-2",
     "path": "/commercial-maintenance",
     "type": "service",
