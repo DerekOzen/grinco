@@ -380,11 +380,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-14T00:56:54.751Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T00:56:54.751Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-14T04:38:58.036Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-25",
