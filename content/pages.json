@@ -587,11 +587,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-14T01:50:44.808Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T01:50:44.808Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-14T03:56:04.103Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-38",
