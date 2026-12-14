@@ -12,13 +12,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-3",
     "path": "/deep-root-fertilization",
-    "type": "page",
+    "type": "service",
     "title": "Deep Root Fertilisation Melbourne | Tree Feeding | Grinco",
     "seoTitle": "Deep Root Fertilisation Melbourne | Tree Feeding | Grinco",
     "seoDescription": "Stressed tree in compacted or clay soil? Deep root fertilisation puts nutrients and air where the feeder roots are. Melbourne tree health visits by Grinco.",
@@ -28,13 +28,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-4",
     "path": "/emergency-services",
-    "type": "page",
+    "type": "service",
     "title": "Emergency Tree Removal Melbourne | Storm Damage | Grinco",
     "seoTitle": "Emergency Tree Removal Melbourne | Storm Damage | Grinco",
     "seoDescription": "Tree down on a roof, fence or driveway? Call Grinco for emergency tree work in Melbourne's west. We make the site safe first, then clear it properly.",
@@ -44,7 +44,7 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
@@ -67,7 +67,7 @@
   {
     "id": "pg-7",
     "path": "/land-clearing",
-    "type": "page",
+    "type": "service",
     "title": "Land Clearing Melbourne | Block & Site Clearing | Grinco",
     "seoTitle": "Land Clearing Melbourne | Block & Site Clearing | Grinco",
     "seoDescription": "Land clearing for new builds, subdivisions and overgrown blocks in Melbourne. Trees, stumps and vegetation cleared, mulched and removed, permits checked first.",
@@ -77,13 +77,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-8",
     "path": "/landscape-services",
-    "type": "page",
+    "type": "service",
     "title": "Landscape Services Melbourne | After-Tree-Work Makeovers",
     "seoTitle": "Landscape Services Melbourne | After-Tree-Work Makeovers",
     "seoDescription": "Finish the job after tree work. Garden clean-ups, planting, mulched beds and yard restoration from the same Grinco team, across Melbourne's west.",
@@ -93,13 +93,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-9",
     "path": "/mulching",
-    "type": "page",
+    "type": "service",
     "title": "Tree Mulching Melbourne | On-Site Wood Chipping | Grinco",
     "seoTitle": "Tree Mulching Melbourne | On-Site Wood Chipping | Grinco",
     "seoDescription": "Turn prunings and felled trees into useful mulch. On-site tree mulching and wood chipping in Melbourne, with the chip left for your garden or taken away.",
@@ -109,13 +109,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-10",
     "path": "/problem-palms",
-    "type": "page",
+    "type": "service",
     "title": "Palm Tree Removal & Trimming Melbourne | Grinco",
     "seoTitle": "Palm Tree Removal & Trimming Melbourne | Grinco",
     "seoDescription": "Palm tree removal, frond trimming, seed pod cleaning and palm stump grinding across Melbourne. Cocos, Canary Island and fan palms handled safely.",
@@ -125,13 +125,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-11",
     "path": "/stump-grinding",
-    "type": "page",
+    "type": "service",
     "title": "Stump Grinding Melbourne | Below Ground Level | Grinco",
     "seoTitle": "Stump Grinding Melbourne | Below Ground Level | Grinco",
     "seoDescription": "Stump grinding across Melbourne for stumps of any size. Ground below soil level, with grindings removed or left as mulch. Send a photo for a free quote.",
@@ -141,13 +141,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-12",
     "path": "/stump-removal",
-    "type": "page",
+    "type": "service",
     "title": "Tree Stump & Root Removal Melbourne | Complete Extraction",
     "seoTitle": "Tree Stump & Root Removal Melbourne | Complete Extraction",
     "seoDescription": "Need the whole stump and roots out for a slab, fence or new planting? Full tree stump and root removal in Melbourne, backfilled and ready to build on.",
@@ -157,13 +157,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-13",
     "path": "/tree-cable-and-bracing",
-    "type": "page",
+    "type": "service",
     "title": "Tree Cabling & Bracing Melbourne | Structural Support",
     "seoTitle": "Tree Cabling & Bracing Melbourne | Structural Support",
     "seoDescription": "Save a valued tree with a weak fork or heavy limb. Tree cabling and bracing in Melbourne, installed after a structural check and inspected over time.",
@@ -173,13 +173,13 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-14",
     "path": "/tree-pruning",
-    "type": "page",
+    "type": "service",
     "title": "Tree Pruning Melbourne | Trimming & Crown Work | Grinco",
     "seoTitle": "Tree Pruning Melbourne | Trimming & Crown Work | Grinco",
     "seoDescription": "Tree pruning and trimming in Melbourne done to the Australian Standard, not lopped. Crown lifting, thinning, reduction and deadwood removal. Get a quote.",
@@ -189,7 +189,7 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
@@ -883,7 +883,7 @@
   {
     "id": "pg-64",
     "path": "/tree-inspections",
-    "type": "page",
+    "type": "service",
     "title": "Tree Inspections & Risk Assessments Melbourne | Grinco",
     "seoTitle": "Tree Inspections & Risk Assessments Melbourne | Grinco",
     "seoDescription": "Worried about a tree near your home, school or car park? Book a tree inspection and risk assessment in Melbourne and get clear, written recommendations.",
@@ -893,13 +893,13 @@
     "status": "published",
     "createdAt": "2026-12-14T04:40:07.569Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-65",
     "path": "/root-barrier-installation",
-    "type": "page",
+    "type": "service",
     "title": "Root Barrier Installation Melbourne | Protect Pipes & Slabs",
     "seoTitle": "Root Barrier Installation Melbourne | Protect Pipes & Slabs",
     "seoDescription": "Stop tree roots reaching footings, pipes and paving without losing the tree. Root barrier installation in Melbourne, with root pruning done correctly.",
@@ -909,7 +909,7 @@
     "status": "published",
     "createdAt": "2026-12-14T04:40:07.569Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
@@ -963,7 +963,7 @@
   {
     "id": "pg-69",
     "path": "/fruit-tree-pruning",
-    "type": "page",
+    "type": "service",
     "title": "Fruit Tree Pruning Melbourne | Seasonal Pruning | Grinco",
     "seoTitle": "Fruit Tree Pruning Melbourne | Seasonal Pruning | Grinco",
     "seoDescription": "Get more fruit and a stronger tree. Seasonal fruit tree pruning for apples, stone fruit, citrus and figs in Melbourne backyards. Book a visit with Grinco.",
@@ -973,13 +973,13 @@
     "status": "published",
     "createdAt": "2026-12-14T04:40:07.569Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
     "id": "pg-70",
     "path": "/hedge-trimming",
-    "type": "page",
+    "type": "service",
     "title": "Hedge Trimming Melbourne | Tall Hedges & Screens | Grinco",
     "seoTitle": "Hedge Trimming Melbourne | Tall Hedges & Screens | Grinco",
     "seoDescription": "Tall or overgrown hedge? Grinco trims, reduces and removes hedges and screening trees across Melbourne's west, with all green waste taken away.",
@@ -989,7 +989,7 @@
     "status": "published",
     "createdAt": "2026-12-14T04:40:07.569Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
@@ -1075,7 +1075,7 @@
   {
     "id": "pg-76",
     "path": "/arborist-reports",
-    "type": "page",
+    "type": "service",
     "title": "Arborist Reports Melbourne | Council & Development Reports",
     "seoTitle": "Arborist Reports Melbourne | Council & Development Reports",
     "seoDescription": "Arborist reports for council permits, planning applications and development sites in Melbourne. Clear findings, tree protection zones and practical advice.",
@@ -1085,7 +1085,7 @@
     "status": "published",
     "createdAt": "2026-12-14T04:40:07.569Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:22:29.661Z",
+    "updatedAt": "2026-12-14T05:25:21.355Z",
     "updatedBy": "alper"
   },
   {
