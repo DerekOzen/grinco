@@ -966,7 +966,7 @@
   },
   {
     "id": "pg-61",
-    "path": "/blog-2",
+    "path": "/blog",
     "type": "page",
     "title": "Tree Care Guides, Costs & Council Rules | Grinco Blog",
     "seoTitle": "Tree Care Guides, Costs & Council Rules | Grinco Blog",
@@ -977,7 +977,7 @@
     "status": "draft",
     "createdAt": "2026-12-14T03:55:19.256Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T03:55:19.256Z",
+    "updatedAt": "2026-12-14T03:56:32.647Z",
     "updatedBy": "alper"
   }
 ]
