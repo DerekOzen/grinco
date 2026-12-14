@@ -45,6 +45,23 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&family=Figtree:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-14T00:53:08.854Z"
+    "updatedAt": "2026-12-14T04:48:25.841Z",
+    "layout": {
+      "enabled": false,
+      "rows": [
+        {
+          "id": "row-a80d5424",
+          "left": [],
+          "center": [],
+          "right": [],
+          "bg": "#ffffff",
+          "color": "#0f172a",
+          "height": 64,
+          "hideMobile": false
+        }
+      ],
+      "accent": "#0f766e",
+      "maxWidth": 1200
+    }
   }
 ]
