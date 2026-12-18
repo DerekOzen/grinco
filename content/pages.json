@@ -392,11 +392,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T00:56:54.751Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:28:12.842Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-18T03:25:03.400Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-28",
