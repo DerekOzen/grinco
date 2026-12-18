@@ -1162,10 +1162,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T02:21:57.212Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-18T02:32:36.030Z",
+    "updatedAt": "2026-12-18T02:32:55.058Z",
     "updatedBy": "alper"
   }
 ]
