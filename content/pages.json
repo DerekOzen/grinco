@@ -2112,11 +2112,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-18T03:22:11.826Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-18T03:22:11.826Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-18T03:28:32.193Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-139",
