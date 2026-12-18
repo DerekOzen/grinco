@@ -1247,5 +1247,21 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:41:27.145Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-87",
+    "path": "/index",
+    "type": "page",
+    "title": "Tree Services Melbourne, Western Suburbs 24/7 | Grinco",
+    "seoTitle": "Tree Services Melbourne, Western Suburbs 24/7 | Grinco",
+    "seoDescription": "Tree services across Melbourne's western suburbs from a Laverton base: removals, stump grinding, pruning and 24/7 emergency call outs. Free quotes, fully insured.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-18T02:41:51.467Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-18T02:41:51.467Z",
+    "updatedBy": "alper"
   }
 ]
