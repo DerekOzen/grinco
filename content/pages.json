@@ -49,7 +49,7 @@
   },
   {
     "id": "pg-6",
-    "path": "/",
+    "path": "/grinco-tree-services-melbourne-western-suburbs-tree-care",
     "type": "page",
     "title": "Grinco Tree Services Melbourne | Western Suburbs Tree Care",
     "seoTitle": "Grinco Tree Services Melbourne | Western Suburbs Tree Care",
@@ -60,9 +60,9 @@
     "status": "published",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T00:54:21.933Z",
+    "updatedAt": "2026-12-18T02:44:38.694Z",
     "updatedBy": "alper",
-    "isHome": true
+    "isHome": false
   },
   {
     "id": "pg-7",
@@ -1251,7 +1251,7 @@
   },
   {
     "id": "pg-87",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Tree Services Melbourne, Western Suburbs 24/7 | Grinco",
     "seoTitle": "Tree Services Melbourne, Western Suburbs 24/7 | Grinco",
@@ -1262,7 +1262,8 @@
     "status": "published",
     "createdAt": "2026-12-18T02:41:51.467Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-18T02:44:30.152Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-18T02:44:38.694Z",
+    "updatedBy": "alper",
+    "isHome": true
   }
 ]
