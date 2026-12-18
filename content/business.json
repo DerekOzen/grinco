@@ -1,12 +1,17 @@
 {
-  "name": "Grinco Tree Services",
+  "name": "ARBCO PTY LTD",
   "phone": "+61 497 497 135",
   "email": "grincomail@gmail.com",
   "url": "https://grinco.com.au/",
   "state": "VIC",
   "country": "AU",
-  "areaServed": "Melbourne western suburbs: Wyndham, Brimbank, Melton and Hobsons Bay",
+  "areaServed": "Melbourne western suburbs: Hobsons Bay, Wyndham, Brimbank, Maribyrnong, Melton, Moonee Valley and the City of Melbourne",
   "logo": "https://grinco.com.au/uploads/grinco-logo.png",
-  "image": "https://grinco.com.au/uploads/arborist-in-hi-vis-and-a-helmet-cutting-a-gum-tree-branch.webp",
-  "priceRange": "$$"
+  "image": "https://grinco.com.au/uploads/grinco-hero-arborist-chainsaw-roped-high-in-tree.webp",
+  "priceRange": "$$",
+  "suburb": "Laverton",
+  "postcode": "3028",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "facebook": "https://www.facebook.com/grinco",
+  "instagram": "https://www.instagram.com/grincotreeservices"
 }
