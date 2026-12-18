@@ -1237,7 +1237,9 @@
     "createdAt": "2026-12-18T02:21:57.212Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:32:55.058Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-permit-large-gum-tree-backyard-sq.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-82",
@@ -1253,7 +1255,9 @@
     "createdAt": "2026-12-18T02:39:58.446Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:45:25.266Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-about-tree-worker-looking-up-at-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree beside a brick home"
   },
   {
     "id": "pg-83",
@@ -1269,7 +1273,9 @@
     "createdAt": "2026-12-18T02:39:58.446Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:45:25.266Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-contact-arborist-ewp-chainsaw-gum.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-84",
@@ -1302,7 +1308,9 @@
     "createdAt": "2026-12-18T02:40:58.708Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:45:25.266Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-stump-old-stump-surface-roots-lawn.webp",
+    "featuredImageAlt": "Old tree stump with surface roots spreading across a lawn"
   },
   {
     "id": "pg-86",
@@ -1318,7 +1326,9 @@
     "createdAt": "2026-12-18T02:41:27.145Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:45:25.266Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-hoppers-gum-tree-front-yard-brick-home.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-87",
@@ -1335,7 +1345,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:44:38.694Z",
     "updatedBy": "alper",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/grinco-hero-arborist-chainsaw-roped-high-in-tree.webp",
+    "featuredImageAlt": "Arborist roped in high up a tree, cutting with a chainsaw"
   },
   {
     "id": "pg-88",
@@ -1351,7 +1363,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-89",
@@ -1384,7 +1398,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-services-worker-chipper-street.webp",
+    "featuredImageAlt": "Tree worker feeding gum branches into a wood chipper on a suburban street"
   },
   {
     "id": "pg-91",
@@ -1417,7 +1433,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-93",
@@ -1467,7 +1485,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-stump-grinding-grinder-wheel.webp",
+    "featuredImageAlt": "Stump grinder wheel cutting into a tree stump in a lawn"
   },
   {
     "id": "pg-96",
@@ -1483,7 +1503,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-97",
@@ -1499,7 +1521,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-tree-removal-arborist-platform-chainsaw.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-98",
@@ -1515,7 +1539,9 @@
     "createdAt": "2026-12-18T03:03:22.728Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:04:40.249Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-cost-gum-tree-front-yard.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-99",
@@ -1531,7 +1557,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-100",
@@ -1547,7 +1575,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:39:19.497Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-cost-gum-tree-front-yard.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-101",
@@ -1563,7 +1593,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:38:57.936Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-gum-tree-backyard-fence.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-102",
@@ -1579,7 +1611,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:40:48.919Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-gum-tree-backyard-fence.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-103",
@@ -1595,7 +1629,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:40:58.687Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-104",
@@ -1611,7 +1647,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-palm-removal-arborist-palm.webp",
+    "featuredImageAlt": "Arborist roped to a palm trunk cutting away fronds"
   },
   {
     "id": "pg-105",
@@ -1627,7 +1665,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:08.678Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-106",
@@ -1643,7 +1683,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-107",
@@ -1659,7 +1701,9 @@
     "createdAt": "2026-12-18T03:19:47.784Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-yucca-fresh-cut-stump.webp",
+    "featuredImageAlt": "Freshly cut tree stump with sawdust in a lawn"
   },
   {
     "id": "pg-108",
@@ -1675,7 +1719,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:27.756Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-gum-tree-backyard-fence.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-109",
@@ -1691,7 +1737,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:37.660Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-stump-grinding-grinder-wheel.webp",
+    "featuredImageAlt": "Stump grinder wheel cutting into a tree stump in a lawn"
   },
   {
     "id": "pg-110",
@@ -1707,7 +1755,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:47.633Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-mulching-worker-chipper-gum-branch.webp",
+    "featuredImageAlt": "Tree worker feeding a gum branch into a wood chipper"
   },
   {
     "id": "pg-111",
@@ -1723,7 +1773,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:57.230Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-land-clearing-worker-tipper-mulch.webp",
+    "featuredImageAlt": "Tree worker beside a tipper truck loaded with mulch"
   },
   {
     "id": "pg-112",
@@ -1739,7 +1791,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-palm-removal-arborist-palm.webp",
+    "featuredImageAlt": "Arborist roped to a palm trunk cutting away fronds"
   },
   {
     "id": "pg-113",
@@ -1755,7 +1809,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-cost-gum-tree-front-yard.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-114",
@@ -1771,7 +1827,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:42:07.307Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-115",
@@ -1787,7 +1845,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:42:16.793Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-116",
@@ -1803,7 +1863,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:42:51.841Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-stump-old-stump-surface-roots-lawn.webp",
+    "featuredImageAlt": "Old tree stump with surface roots spreading across a lawn"
   },
   {
     "id": "pg-117",
@@ -1819,7 +1881,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:02.032Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-storm-fallen-gum-tree-driveway.webp",
+    "featuredImageAlt": "Gum tree brought down by a storm across a driveway and fence"
   },
   {
     "id": "pg-118",
@@ -1835,7 +1899,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:11.391Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-services-worker-chipper-street.webp",
+    "featuredImageAlt": "Tree worker feeding gum branches into a wood chipper on a suburban street"
   },
   {
     "id": "pg-119",
@@ -1851,7 +1917,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:21.118Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-tree-removal-arborist-platform-chainsaw.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-120",
@@ -1867,7 +1935,9 @@
     "createdAt": "2026-12-18T03:20:41.218Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-121",
@@ -1883,7 +1953,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:46:57.503Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-122",
@@ -1899,7 +1971,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:07.539Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-cost-gum-tree-front-yard.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-123",
@@ -1915,7 +1989,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:16.828Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-124",
@@ -1931,7 +2007,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:26.324Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-services-worker-chipper-street.webp",
+    "featuredImageAlt": "Tree worker feeding gum branches into a wood chipper on a suburban street"
   },
   {
     "id": "pg-125",
@@ -1947,7 +2025,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:35.857Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-tree-removal-arborist-platform-chainsaw.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-126",
@@ -1963,7 +2043,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:45.742Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-127",
@@ -1979,7 +2061,9 @@
     "createdAt": "2026-12-18T03:21:18.922Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:47:55.579Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-gum-tree-backyard-fence.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-128",
@@ -1995,7 +2079,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:45:04.275Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-129",
@@ -2011,7 +2097,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:45:14.924Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-gum-tree-backyard-fence.webp",
+    "featuredImageAlt": "Large gum tree standing in a suburban backyard"
   },
   {
     "id": "pg-130",
@@ -2027,7 +2115,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:39:52.961Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-131",
@@ -2043,7 +2133,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:31.495Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-guide-lawn-after-stump-grinding.webp",
+    "featuredImageAlt": "Lawn after stump grinding, with mulch level with the grass"
   },
   {
     "id": "pg-132",
@@ -2059,7 +2151,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:40.716Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-storm-fallen-gum-tree-driveway.webp",
+    "featuredImageAlt": "Gum tree brought down by a storm across a driveway and fence"
   },
   {
     "id": "pg-133",
@@ -2075,7 +2169,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:50.553Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-134",
@@ -2091,7 +2187,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:43:59.963Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-135",
@@ -2107,7 +2205,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:44:10.409Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-cost-gum-tree-front-yard.webp",
+    "featuredImageAlt": "Large gum tree in the front yard of a brick home"
   },
   {
     "id": "pg-136",
@@ -2123,7 +2223,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:44:44.022Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-137",
@@ -2139,7 +2241,9 @@
     "createdAt": "2026-12-18T03:21:44.833Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:44:55.076Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-pruning-climber-roped-chainsaw.webp",
+    "featuredImageAlt": "Climber roped into a tree cutting a limb with a chainsaw"
   },
   {
     "id": "pg-138",
@@ -2172,7 +2276,9 @@
     "createdAt": "2026-12-18T03:22:11.826Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:58:28.664Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-land-clearing-worker-tipper-mulch.webp",
+    "featuredImageAlt": "Tree worker beside a tipper truck loaded with mulch"
   },
   {
     "id": "pg-140",
@@ -2188,7 +2294,9 @@
     "createdAt": "2026-12-18T03:22:11.826Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:48:49.731Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-stump-old-stump-surface-roots-lawn.webp",
+    "featuredImageAlt": "Old tree stump with surface roots spreading across a lawn"
   },
   {
     "id": "pg-141",
@@ -2204,7 +2312,9 @@
     "createdAt": "2026-12-18T03:22:11.826Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:48:49.731Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-palm-removal-arborist-palm.webp",
+    "featuredImageAlt": "Arborist roped to a palm trunk cutting away fronds"
   },
   {
     "id": "pg-142",
@@ -2221,7 +2331,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:59:39.865Z",
     "updatedBy": "alper",
-    "isBlogIndex": true
+    "isBlogIndex": true,
+    "featuredImage": "/uploads/grinco-services-worker-chipper-street.webp",
+    "featuredImageAlt": "Tree worker feeding gum branches into a wood chipper on a suburban street"
   },
   {
     "id": "pg-143",
@@ -2237,7 +2349,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:46:38.232Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-commercial-worker-assessing-gum.webp",
+    "featuredImageAlt": "Tree worker in hi-vis looking up at a large gum tree"
   },
   {
     "id": "pg-144",
@@ -2253,7 +2367,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-tree-removal-arborist-platform-chainsaw.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-145",
@@ -2269,7 +2385,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:45:44.527Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-146",
@@ -2285,7 +2403,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-land-clearing-worker-tipper-mulch.webp",
+    "featuredImageAlt": "Tree worker beside a tipper truck loaded with mulch"
   },
   {
     "id": "pg-147",
@@ -2301,7 +2421,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:46:47.745Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-tree-removal-arborist-platform-chainsaw.webp",
+    "featuredImageAlt": "Arborist in an elevated work platform cutting a gum tree with a chainsaw"
   },
   {
     "id": "pg-148",
@@ -2317,7 +2439,9 @@
     "createdAt": "2026-12-18T03:22:36.000Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:45:54.573Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-landscape-gum-lawn-garden-beds.webp",
+    "featuredImageAlt": "Gum tree, neat lawn and mulched garden beds behind a brick home"
   },
   {
     "id": "pg-149",
@@ -2333,7 +2457,9 @@
     "createdAt": "2026-12-18T03:29:00.041Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-storm-fallen-gum-tree-driveway.webp",
+    "featuredImageAlt": "Gum tree brought down by a storm across a driveway and fence"
   },
   {
     "id": "pg-150",
@@ -2349,7 +2475,9 @@
     "createdAt": "2026-12-18T03:29:00.041Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-land-clearing-worker-tipper-mulch.webp",
+    "featuredImageAlt": "Tree worker beside a tipper truck loaded with mulch"
   },
   {
     "id": "pg-151",
@@ -2365,7 +2493,9 @@
     "createdAt": "2026-12-18T03:29:00.041Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:41:18.472Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-mulching-worker-chipper-gum-branch.webp",
+    "featuredImageAlt": "Tree worker feeding a gum branch into a wood chipper"
   },
   {
     "id": "pg-152",
@@ -2381,7 +2511,9 @@
     "createdAt": "2026-12-18T03:29:00.041Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:31:03.808Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-palm-arborist-roped-palm-fronds.webp",
+    "featuredImageAlt": "Arborist roped to a palm trunk cutting away dead fronds"
   },
   {
     "id": "pg-153",
@@ -2397,6 +2529,8 @@
     "createdAt": "2026-12-18T03:50:13.930Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-18T03:50:36.787Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/grinco-mulching-worker-chipper-gum-branch.webp",
+    "featuredImageAlt": "Tree worker feeding a gum branch into a wood chipper"
   }
 ]
