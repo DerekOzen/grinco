@@ -1167,5 +1167,53 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-18T02:32:55.058Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-82",
+    "path": "/about-us",
+    "type": "page",
+    "title": "About Grinco Tree Services | Laverton Tree Crew, 10+ Years",
+    "seoTitle": "About Grinco Tree Services | Laverton Tree Crew, 10+ Years",
+    "seoDescription": "Meet Grinco Tree Services, a Laverton based tree crew working across Melbourne's western suburbs for more than 10 years. Fully insured, open 24/7, free quotes.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-18T02:39:58.446Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-18T02:39:58.446Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-83",
+    "path": "/contact-us",
+    "type": "page",
+    "title": "Contact Grinco | Free Tree Removal Quote, Open 24/7",
+    "seoTitle": "Contact Grinco | Free Tree Removal Quote, Open 24/7",
+    "seoDescription": "Get a free tree removal quote from Grinco. Call 0497 497 135 any time, 24/7, or send photos through the form. Laverton based, working across Melbourne's west.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-18T02:39:58.446Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-18T02:39:58.446Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-84",
+    "path": "/thank-you",
+    "type": "page",
+    "title": "Thank You | Your Quote Request Is In | Grinco",
+    "seoTitle": "Thank You | Your Quote Request Is In | Grinco",
+    "seoDescription": "Thanks for contacting Grinco Tree Services. Your quote request has been sent. For anything urgent, call 0497 497 135 any time.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-18T02:39:58.446Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-18T02:39:58.446Z",
+    "updatedBy": "alper"
   }
 ]
