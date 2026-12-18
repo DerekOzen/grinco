@@ -1290,9 +1290,11 @@
     "status": "published",
     "createdAt": "2026-12-18T02:39:58.446Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-18T02:43:16.967Z",
-    "updatedBy": "alper",
-    "noindex": true
+    "updatedAt": "2026-12-18T06:01:10.591Z",
+    "updatedBy": "joshua",
+    "noindex": true,
+    "featuredImage": "/uploads/tree-worker-feeding-a-gum-branch-into-a-wood-chipper-on-a.webp",
+    "featuredImageAlt": "Thanks, Your Request Is In"
   },
   {
     "id": "pg-85",
