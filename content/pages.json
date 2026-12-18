@@ -124,11 +124,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-14T00:54:00.779Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-14T05:25:21.355Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-18T03:01:53.798Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-11",
