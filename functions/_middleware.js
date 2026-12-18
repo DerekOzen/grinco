@@ -24,7 +24,7 @@
 //     Only page-like GET/HEAD requests are checked; /admin, /uploads and file-like paths never are.
 //     If the second lookup fails for any reason, the original response is returned unchanged.
 
-const REDIRECTS = {};
+const REDIRECTS = {"/tree-removal-in-melbourne-cost-process-what-to-expect/":"/tree-removal-cost/","/professional-tree-removal-services-complete-homeowner-guide/":"/tree-removal/","/emergency-tree-removal-in-melbourne-when-you-need-it-fast/":"/emergency-services/","/land-clearing-services-in-melbourne-what-to-expect-before-a-new-build-or-landscaping-project/":"/land-clearing-for-residential-and-commercial-projects-what-to-expect-before-work-begins/","/tree-cabling-and-bracing-explained-how-structural-support-can-extend-a-trees-life/":"/tree-cable-and-bracing/","/author/derek/":"/blog/","/author/grinco/":"/blog/","/category/uncategorised/":"/blog/"};
 
 export async function onRequest(context) {
   const { request, next } = context;
