@@ -24,7 +24,7 @@
 //     Only page-like GET/HEAD requests are checked; /admin, /uploads and file-like paths never are.
 //     If the second lookup fails for any reason, the original response is returned unchanged.
 
-const REDIRECTS = {"/land-clearing-for-residential-and-commercial-projects-what-to-expect-before-work-begins/":"/land-clearing-services-in-melbourne-what-to-expect-before-a-new-build-or-landscaping-project/"};
+const REDIRECTS = {};
 
 export async function onRequest(context) {
   const { request, next } = context;
